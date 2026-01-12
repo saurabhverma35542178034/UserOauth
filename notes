@@ -1,0 +1,3 @@
+Index
+    when we do index - it follows B-Tree 
+    B-Tree it takes O(\log n)$ search time
